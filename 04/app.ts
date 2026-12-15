@@ -1,7 +1,11 @@
-let user;
+const enum Gender { m = 'male', f = 'female' }
 
-function printUserInfo(user): string {
-    return '';
+let user: [firstName: string, lastName: string, age: number, gender: Gender] = ['michal', 'wasiak', 45, Gender.m];
+
+function printUserInfo(
+    user: [firstName: string, lastName: string, age: number, gender: Gender]
+): string {
+    return `${user[0]} ${user[1]} ${user[2]} ${user[3]}`;
 }
 
 
