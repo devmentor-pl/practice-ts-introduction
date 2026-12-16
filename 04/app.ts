@@ -1,4 +1,4 @@
-const enum Gender { m = 'male', f = 'female' }
+const enum Gender { m = 'mężczyzna', f = 'kobieta' }
 
 let user: [firstName: string, lastName: string, age: number, gender: Gender] = ['michal', 'wasiak', 45, Gender.m];
 
