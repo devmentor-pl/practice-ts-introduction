@@ -1,8 +1,8 @@
-let firstName;
-let age;
-let isStudent;
-let empty;
-let notDefined
+let firstName: string = 'michal';
+let age: number = 45;
+let isStudent: boolean = true;
+let empty: null = null;
+let notDefined: undefined = undefined;
 
 
 function getBasicTypes(): object {
